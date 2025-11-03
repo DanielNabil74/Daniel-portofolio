@@ -1,0 +1,230 @@
+.mainDiv {
+    background-color: #00051c;
+}
+
+body {
+    background-color: white;
+    height: 5000px;
+}
+
+.header {
+    display: inline-flex;
+    display: flex;
+    justify-content: space-evenly;
+    padding-top: 50px;
+}
+
+.info {
+    color: white;
+    flex-direction: column;
+    display: flex;
+    justify-content: center;
+}
+
+.job {
+    color: #CECDCD;
+    font-family: itim, sans-serif;
+    align-self: center;
+    font-size: 40px;
+    text-align: center;
+}
+
+.container {
+    display: inline-flex;
+    flex-direction: row;
+}
+
+.navbar-nav {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+}
+
+.navbar {
+    padding-top: 70px;
+    width: 100%;
+    font-size: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+
+}
+
+.nav-link {
+    text-decoration: none;
+    color: white;
+    font-family: itim, sans-serif;
+    cursor: pointer;
+}
+
+.img {
+    display: inline-flex;
+    background-color: black;
+    background-image: url("../imgs/grad Formal .png");
+    background-size: cover;
+    background-position: top center;
+    height: 450px;
+    width: 450px;
+    border-radius: 225px;
+}
+
+.name {
+    font-family: itim, sans-serif;
+    align-self: center;
+    font-size: 100px;
+}
+
+.description {
+    font-family: itim, sans-serif;
+    align-self: center;
+    font-size: 50px;
+}
+
+.education-container {
+    padding-left: 30px;
+    padding-right: 30px;
+    padding-top: 10px;
+    height: 650px;
+}
+
+.education-header {
+    /* padding-left: 20px; */
+    color: #00051c;
+    font-size: 30px;
+    width: 100%;
+    font-family: itim, sans-serif;
+    border-width: 0px 0px 2px 0px;
+    border-color: black;
+    border-style: solid;
+    margin-bottom: 10px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.education-item-year {
+    display: inline;
+    align-self: center;
+    color: #00051c;
+    font-weight: bold;
+}
+
+.education-item-grade {
+    display: inline;
+    align-self: center;
+    color: #00051c;
+    font-size: 25;
+    font-weight: bold;
+
+
+}
+
+.education-item-college {
+    font-size: 20px;
+    align-self: center;
+    font-weight: bold;
+    color: #00051c;
+
+}
+
+.education-card {
+    background-color: #b6b3b3;
+    margin-bottom: 15px;
+    display: flex;
+    /* justify-content: center; */
+    flex-direction: row;
+    height: 150px;
+    width: 100%;
+    border-radius: 20px;
+    box-shadow: 2px 2px 2px black;
+}
+
+.education-card-content {
+    display: flex;
+    flex-direction: column;
+    width: 85%;
+    justify-content: center;
+}
+
+.education-card-img {
+    align-self: left;
+    height: 130px;
+    width: 130px;
+    border-radius: 60px;
+    background-size: cover;
+    margin: 10px;
+}
+
+.experience-description {
+    display: inline;
+    align-self: center;
+    color: #00051c;
+    text-align: center;
+}
+
+.arrow-up {
+    width: 35px;
+    height: 35px;
+    align-self: right;
+    border-radius: 5px;
+
+}
+
+.arrow-up :hover {
+    background-color: #acacac;
+}
+
+.project-image {
+    width: 90%;
+    max-height: 200px;
+    background-size: cover;
+    background-position: center center;
+    padding: 10px;
+    margin-left: 25px;
+    margin-right: 25px;
+}
+
+.project-card {
+    width: 32.5%;
+    height: 800px;
+    background-color: #d4d4d4;
+    margin: 5px;
+}
+
+.project-title {
+    font-size: 40px;
+    font-weight: bold;
+    text-align: center;
+    font-family: itim, sans-serif;
+    height: 100px;
+    vertical-align: middle;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.project-subtitle {
+    font-size: 25px;
+    text-align: center;
+    font-family: itim, sans-serif;
+}
+
+.project-text {
+    margin-top: 20px;
+}
+
+.project-section-container {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.card-footer {
+    text-align: center;
+}
+
+/* ########################################################################################################### */
+/* ########################################################################################################### */
+/* ########################################################################################################### */
+/* ########################################################################################################### */
+/* ########################################################################################################### */
